@@ -11,11 +11,6 @@ The ID token and the key set are the estate's one JOSE,
 `xmip-core-library-jose` (`jose::jwt`, `jose::jwk`), which `jwt` verifies
 with too, and the window is `authenticate::clock`'s.
 
-## Toolchain
-
-`rust-toolchain.toml` pins the toolchain for the whole estate. Do not change it
-here.
-
 ## Verification
 
 The included workflow is manual-only and calls the versioned shared workflow at
