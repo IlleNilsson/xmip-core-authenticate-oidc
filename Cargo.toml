@@ -14,14 +14,14 @@ path = "src/lib.rs"
 # A Technology depends on its parent Capability, never the reverse
 # (repository-model.md): authenticate for the trait, the clock and the claims
 # checks, context for Verified, xcore for the mechanism catalog.
-authenticate = { package = "xmip-core-authenticate", git = "https://github.com/IlleNilsson/xmip-core-authenticate", branch = "main" }
-context = { package = "xmip-core-context", git = "https://github.com/IlleNilsson/xmip-core-context", branch = "main" }
-xcore = { package = "xmip-core", git = "https://github.com/IlleNilsson/xmip-core", branch = "main" }
+authenticate = { workspace = true }
+context = { workspace = true }
+xcore = { workspace = true }
 # identify for Presented, the evidence names and the user principal name.
-identify = { package = "xmip-core-identify", git = "https://github.com/IlleNilsson/xmip-core-identify", branch = "main" }
+identify = { workspace = true }
 # The ID token and the issuer's key set are the estate's one JOSE
 # (`jose::jwt`, `jose::jwk`), which authenticate/jwt verifies with too.
-jose = { package = "xmip-core-library-jose", git = "https://github.com/IlleNilsson/xmip-core-library-jose", branch = "main", features = ["key"] }
+jose = { workspace = true, features = ["key"] }
 
 [dev-dependencies]
 # The tests mint tokens: rand to generate the RSA key, RS256 and ES256 to
@@ -32,7 +32,7 @@ jose = { package = "xmip-core-library-jose", git = "https://github.com/IlleNilss
 rand = "0.8"
 rsa = { version = "0.9", features = ["sha2"] }
 p256 = { version = "0.14", features = ["ecdsa", "getrandom"] }
-codec = { package = "xmip-core-library-codec", git = "https://github.com/IlleNilsson/xmip-core-library-codec", branch = "main" }
+codec = { workspace = true }
 
 [lints]
 workspace = true
