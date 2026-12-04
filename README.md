@@ -1,7 +1,7 @@
 # xmip-core-authenticate-oidc
 
 Authenticate by oidc: verifies an ID token against the issuer's published keys and the nonce. A technology of
-[xmip-core-authenticate](https://github.com/IlleNilsson/xmip-core-authenticate).
+[xmip-core-authenticate](https://github.com/xmip-io/xmip-core-authenticate).
 
 It checks an ID token's RS256 or ES256 signature against a JWKS document held
 as configuration, then issuer, audience, `azp`, expiry with leeway, the subject
@@ -14,4 +14,4 @@ with too, and the window is `authenticate::clock`'s.
 ## Verification
 
 The included workflow is manual-only and calls the versioned shared workflow at
-`IlleNilsson/.github@v1`.
+`xmip-io/.github@v1`.

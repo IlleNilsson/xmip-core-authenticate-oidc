@@ -3,7 +3,7 @@ name = "xmip-core-authenticate-oidc"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-authenticate-oidc"
+repository = "https://github.com/xmip-io/xmip-core-authenticate-oidc"
 description = "Authenticate by oidc: verifies an ID token against the issuer's published keys and the nonce."
 publish.workspace = true
 
