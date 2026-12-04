@@ -37,6 +37,7 @@
 
 use authenticate::claims::{self, Expected};
 use authenticate::clock::Clock;
+use authenticate::mechanism;
 use authenticate::{AuthenticateError, Authenticator};
 use context::Verified;
 use identify::Presented;
@@ -46,8 +47,8 @@ use jose::jwk::KeySet;
 use jose::jws::Algorithm;
 use jose::jwt::Token;
 use std::sync::Mutex;
+use xcore::Mechanism;
 use xcore::lock::Locked;
-use xcore::{Mechanism, mechanism};
 
 /// How many nonces may be outstanding before the oldest is forgotten.
 const OUTSTANDING: usize = 4096;
